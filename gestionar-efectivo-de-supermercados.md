@@ -1,0 +1,1 @@
+[gestionar efectivo de supermercados](https://www.prosegur.es/prosegursmartcash/sectores/supermercados)
